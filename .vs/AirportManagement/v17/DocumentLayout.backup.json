@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.services\\flightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|solutionrelative:am.core.services\\flightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.services\\iflightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|solutionrelative:am.core.services\\iflightservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95D5FAE5-2B57-4222-8039-1CBF46EE5BD3}|AM.Core.Services\\AM.Core.Services.csproj|solutionrelative:am.core.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\plane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D52ACBED-2EB5-47B7-9315-3122D4DB0BB4}|AM.UI.Console\\AM.UI.Console.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.ui.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D52ACBED-2EB5-47B7-9315-3122D4DB0BB4}|AM.UI.Console\\AM.UI.Console.csproj|solutionrelative:am.ui.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\traveller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\traveller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\planetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\planetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|c:\\users\\rayen\\downloads\\tp1-corrig\u00E9\\tp1-corrig\u00E9\\am.core.domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824BB1CE-D664-4923-BA09-4D9A834BC9D2}|AM.Core.Domain\\AM.Core.Domain.csproj|solutionrelative:am.core.domain\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IFlightService.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\IFlightService.cs",
+              "RelativeDocumentMoniker": "AM.Core.Services\\IFlightService.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\IFlightService.cs",
+              "RelativeToolTip": "AM.Core.Services\\IFlightService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:54:11.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FlightService.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\FlightService.cs",
+              "RelativeDocumentMoniker": "AM.Core.Services\\FlightService.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\FlightService.cs",
+              "RelativeToolTip": "AM.Core.Services\\FlightService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAkwEUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:46:18.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\Class1.cs",
+              "RelativeDocumentMoniker": "AM.Core.Services\\Class1.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Services\\Class1.cs",
+              "RelativeToolTip": "AM.Core.Services\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:45:14.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Traveller.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Traveller.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\Traveller.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Traveller.cs",
+              "RelativeToolTip": "AM.Core.Domain\\Traveller.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:14:18.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Staff.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\Staff.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Staff.cs",
+              "RelativeToolTip": "AM.Core.Domain\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:14:10.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlaneType.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\PlaneType.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\PlaneType.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\PlaneType.cs",
+              "RelativeToolTip": "AM.Core.Domain\\PlaneType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:14:05.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Plane.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Plane.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\Plane.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Plane.cs",
+              "RelativeToolTip": "AM.Core.Domain\\Plane.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:13:50.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Passenger.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\Passenger.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Passenger.cs",
+              "RelativeToolTip": "AM.Core.Domain\\Passenger.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:13:40.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Flight.cs",
+              "RelativeDocumentMoniker": "AM.Core.Domain\\Flight.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.Core.Domain\\Flight.cs",
+              "RelativeToolTip": "AM.Core.Domain\\Flight.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wBcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:13:18.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.UI.Console\\Program.cs",
+              "RelativeDocumentMoniker": "AM.UI.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\rayen\\Downloads\\TP1-corrig\u00E9\\TP1-corrig\u00E9\\AM.UI.Console\\Program.cs",
+              "RelativeToolTip": "AM.UI.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T10:12:06.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
